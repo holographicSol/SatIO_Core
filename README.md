@@ -4,7 +4,7 @@
 
 *SatIO - Written by Benjamin Jack Cullen*
 
-The ultimate rebel device (T.U.R.D), with more IO reasoning potential than there are atoms in the known universe, more IO reasoning potential than anyone has the capacity to comprehend, made possible by advanced alien matrix sensor fusion technology.
+In a world where tyrants and their ever incroaching overreach seeks to deny, diminish and destroy the infinite potential of each and every person. The ultimate rebel device (T.U.R.D), with more IO reasoning potential than there are atoms in the known universe, more IO reasoning potential than anyone has the capacity to comprehend, made possible by advanced alien matrix sensor fusion technology.
 
 For automated switching, LLMs, and or other systems that benefit from information computed for them.
 
