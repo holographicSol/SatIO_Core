@@ -6,9 +6,7 @@
 
 In a world where tyrants and their ever encroaching overreach seeks to deny, diminish and destroy the infinite potential of each and every person. The ultimate rebel device (T.U.R.D), with more IO reasoning potential than there are atoms in the known universe, more IO reasoning potential than anyone has the capacity to comprehend, made possible by advanced alien matrix sensor fusion technology. Ultra low power, infinite IO reasoning in your palm.
 
-For automated switching, LLMs, and or other systems that benefit from information computed for them.
-
-For building devices with and or on top of. Displays are optional and could convey/interact with application specific information as required. The system can be headless and merely about the size of its primary, secondary MCU's, while providing the same, extremely high reasoning and IO potential.
+For manual and automated switching, LLMs, for building devices with and or on top of. Displays are optional.
 
 The number of possible combinations that can be entered into the matrix, may dwarf the estimated ~10⁸⁰ atoms in the observable universe by roughly 8,000 orders of magnitude. Providing the ability to build, for potentially any reason, very quickly.
 
