@@ -10,8 +10,6 @@ For manual and automated switching, LLMs, for building devices with and or on to
 
 The number of possible combinations that can be entered into the matrix, may dwarf the estimated ~10⁸⁰ atoms in the observable universe by roughly 8,000 orders of magnitude. Providing the ability to build, for potentially any reason, very quickly.
 
-![plot](./EXTRA/inaccurate_pcb_rep_1.jpg)
-
 ![plot](./EXTRA/inaccurate_pcb_rep_2.jpg)
 
 ![plot](./EXTRA/SatIO_720x720_15.JPG)
